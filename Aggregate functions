@@ -1,0 +1,13 @@
+Aim:Implementation of aggregate funstions-Sum,Avg,Max,Min,Count. Use Group-by and Having caluse
+Query:
+SUM=>SELECT column_name, SUM(column_name) FROM table_name GROUP BY column_name;
+
+AVERAGE=> SELECT column_name, AVG(column_name) FROM table_name GROUP BY column_name;
+
+MAXIMUM=> SELECT column_name, MAX(column_name) FROM table_name GROUP BY column_name;
+
+MINIMUM=> SELECT column_name, MIN(column_name) FROM table_name GROUP BY column_name;
+
+COUNT=> SELECT column_name, COUNT(*) FROM table_name GROUP BY column_name;
+
+GROUP-BY AND HAVING=> SELECT column_name, SUM(column_name) FROM table_name GROUP BY column_name HAVING SUM(column_name) > value;
